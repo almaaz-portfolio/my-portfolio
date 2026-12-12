@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio | Freelancer</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0b1120;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+h1 {
+    font-size: 45px;
+    color: #60a5fa;
+    text-align: center;
+    margin: 50px 0 20px;
+}
+
+h2 {
+    color: #60a5fa;
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+p {
+    color: #cbd5e1;
+    text-align: center;
+    font-size: 18px;
+}
+
+section {
+    padding: 50px 20px;
+    margin: 25px auto;
+    max-width: 900px;
+    background: #111c32;
+    border-radius: 15px;
+}
+
+a {
+    color: #60a5fa;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #ffffff;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #cbd5e1;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 22px;
+    background: #111c32;
+    border-bottom: 1px solid #263650;
+}
+
+nav a {
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+@media (max-width: 600px) {
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    section {
+        margin: 15px;
+        padding: 30px 15px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+}
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #111c32, #1e3a5f);
+    border: 1px solid #263650;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    margin-bottom: 30px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background: #3b82f6;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.hero-btn:hover {
+    background: #2563eb;
+}
+#services p {
+    background: #1e293b;
+    padding: 18px;
+    margin: 12px auto;
+    max-width: 600px;
+    border-radius: 10px;
+    border: 1px solid #334155;
+    transition: 0.3s;
+}
+
+#services p:hover {
+    background: #263650;
+    transform: translateY(-3px);
+}
+#projects p {
+    background: #1e293b;
+    padding: 20px;
+    margin: 15px auto;
+    max-width: 600px;
+    border-radius: 10px;
+    border: 1px solid #334155;
+}
+
+#projects p:hover {
+    border-color: #60a5fa;
+    transform: translateY(-3px);
+    transition: 0.3s;
+}
+</style>
+</head>
+
+<body>
+</nav>
+<header>
+    <div class="logo">MY PORTFOLIO.</div>
+    <nav>
+        <section id="home" class="hero">
+    <h1>Hi, I'm a Freelancer</h1>
+    <p>I create websites, designs and digital experiences.</p>
+    <a href="#projects" class="hero-btn">View My Work</a>
+</section>
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a creative freelancer interested in web development,
+        graphic designing and digital solutions.
+        My goal is to help businesses build their online presence.
+    </p>
+</section>
+<section id="services">
+    <h2>My Services</h2>
+
+    <p>Web Design & Development</p>
+    <p>Graphic Designing</p>
+    <p>Social Media Posts</p>
+    <p>Basic Video Editing</p>
+</section>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>Hello, I'm <span>Your Almaaz</span></h1>
+    <p>
+        I'm a creative freelancer learning web development
+        and graphic design. I create modern digital experiences
+        for businesses and brands.
+    </p>
+    <a href="#services" class="btn">Explore My Services</a>
+</div>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        Welcome to my portfolio! I'm building my skills in
+        graphic design, website development and digital creativity.
+        My goal is to help businesses grow online.
+    </p>
+</section>
+
+<section id="services">
+    <h2>My Services</h2>
+    <div class="cards">
+
+        <div class="card">
+            <h3>Graphic Design</h3>
+            <p>Social media posts, banners and creative designs.</p>
+        </div>
+
+        <div class="card">
+            <h3>Website Design</h3>
+            <p>Modern and responsive websites for businesses.</p>
+        </div>
+
+        <div class="card">
+            <h3>Digital Branding</h3>
+            <p>Creative visuals to build a strong brand identity.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Let's Work Together</h2>
+    <p>Have a project in mind? Let's connect!</p>
+    <a href="https://wa.me/91XXXXXXXXXX" class="btn" target="_blank">Chat on WhatsApp</a>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Social Media Design</h3>
+            <p>Creative Instagram posts and promotional graphics for businesses.</p>
+        </div>
+
+        <div class="card">
+            <h3>Business Website</h3>
+            <p>A modern website concept for a small business.</p>
+        </div>
+
+        <div class="card">
+            <h3>Brand Posters</h3>
+            <p>Attractive promotional posters and digital advertisements.</p>
+        </div>
+
+    </div>
+</section>
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Interested in working together? Contact me.</p>
+    <p>Email: <a href="mailto:almaazkhan366@gmail.com">your-almaazkhan366@gmail.com</a></p>
+</section>
+<footer>
+    © 2026 My Portfolio. All Rights Reserved.
+</footer>
+
+</body>
+</html>
