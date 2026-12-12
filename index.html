@@ -203,6 +203,31 @@ nav a:hover {
         grid-template-columns: 1fr;
     }
 }
+.contact-box {
+    background: #1e293b;
+    padding: 30px;
+    margin: 30px auto 0;
+    max-width: 600px;
+    border-radius: 15px;
+    border: 1px solid #334155;
+    text-align: center;
+}
+
+.contact-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 13px 30px;
+    background: #3b82f6;
+    color: white;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.contact-btn:hover {
+    background: #2563eb;
+    transform: translateY(-3px);
+}
 </style>
 </head>
 
@@ -280,11 +305,7 @@ nav a:hover {
     </div>
 </section>
 
-<section id="contact">
-    <h2>Let's Work Together</h2>
-    <p>Have a project in mind? Let's connect!</p>
-    <a href="https://wa.me/91XXXXXXXXXX" class="btn" target="_blank">Chat on WhatsApp</a>
-</section>
+
 
 <<section id="projects">
     <h2>My Projects</h2>
@@ -313,9 +334,17 @@ nav a:hover {
     </div>
 </section>
 <section id="contact">
-    <h2>Contact Me</h2>
-    <p>Interested in working together? Contact me.</p>
-    <p>Email: <a href="mailto:almaazkhan366@gmail.com">your-almaazkhan366@gmail.com</a></p>
+    <h2>Let's Work Together</h2>
+    <p>Have a project in mind? Let's connect!</p>
+
+    <div class="contact-box">
+        <p>For business enquiries and collaborations, contact me.</p>
+
+        <a class="contact-btn"
+        href="mailto:almaazkhan366@gmail.com">
+        Send Me an Email
+        </a>
+    </div>
 </section>
 <footer>
     © 2026 My Portfolio. All Rights Reserved.
