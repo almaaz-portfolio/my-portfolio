@@ -284,6 +284,42 @@ nav a:hover {
         font-size: 36px;
     }
 }
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+@media (max-width: 600px) {
+    body {
+        overflow-x: hidden;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+        width: 100%;
+    }
+
+    .card {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .card img {
+        width: 100%;
+        height: auto;
+    }
+
+    nav {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        padding: 60px 15px;
+    }
+}
 </style>
 </head>
 
@@ -402,6 +438,7 @@ nav a:hover {
 
 <<section id="projects">
     <h2>My Projects</h2>
+    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800" alt="Business Website Preview">
     <p>Here are some examples of my creative work.</p>
 
     <div class="cards">
@@ -414,18 +451,21 @@ nav a:hover {
 
         <div class="card">
             <h3>🎨 Social Media Design</h3>
+            <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?w=800" alt="Social Media Design">
             <p>Creative Instagram posts and promotional graphics for brands.</p>
             <span>Graphic Design</span>
         </div>
 
         <div class="card">
             <h3>📢 Brand Posters</h3>
+            <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?w=800" alt="Brand Posters">
             <p>Attractive promotional posters and digital advertisements.</p>
             <span>Creative Design</span>
         </div>
 
     </div>
-</section>
+</section
+
 <section id="contact">
     <h2>Let's Work Together</h2>
     <p>Have a project in mind? Let's connect!</p>
